@@ -1,0 +1,38 @@
+Baseline Logistic Regression Metrics
+Train Size : 26029
+Test Size : 6508
+categorical columns: 9: ['workclass', 'education', 'marital_status', 'occupation', 'relationship', 'race', 'sex', 'native_country', 'hour_bucket']
+numerical columns: 7: ['age', 'fnlwgt', 'education_num', 'capital_gain', 'capital_loss', 'hours_per_week', 'capital_total']
+Accuracy: 0.8566
+Balanced Accuracy: 0.7771
+ROC AUC: 0.9130
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.89      0.93      0.91      4940
+           1       0.74      0.62      0.68      1568
+
+    accuracy                           0.86      6508
+   macro avg       0.81      0.78      0.79      6508
+weighted avg       0.85      0.86      0.85      6508
+
+
+Threshold Analysis:
+ threshold  precision   recall  f1_score  accuracy
+      0.10   0.453911 0.954719  0.615290  0.712354
+      0.15   0.503418 0.939413  0.655541  0.762139
+      0.20   0.541330 0.897959  0.675462  0.792102
+      0.25   0.576190 0.848852  0.686436  0.813153
+      0.30   0.622513 0.818240  0.707082  0.836663
+      0.35   0.653867 0.760204  0.703037  0.845267
+      0.40   0.679050 0.711097  0.694704  0.849416
+      0.45   0.715353 0.671556  0.692763  0.856484
+      0.50   0.740348 0.623724  0.677051  0.856638
+      0.55   0.778346 0.582270  0.666180  0.859404
+      0.60   0.804453 0.529974  0.638985  0.855716
+      0.65   0.834812 0.480230  0.609717  0.851875
+      0.70   0.871053 0.422194  0.568729  0.845728
+      0.75   0.894737 0.357781  0.511162  0.835126
+      0.80   0.922631 0.304209  0.457554  0.826214
+      0.85   0.949868 0.229592  0.369800  0.811463

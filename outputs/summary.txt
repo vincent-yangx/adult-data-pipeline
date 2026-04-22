@@ -1,0 +1,51 @@
+Total Rows: 32537
+Total Columns: 18
+
+Income Distribution:
+income
+<=50K    24698
+>50K      7839
+
+Top 10 Workclass Counts:
+workclass
+Private             22673
+Self-emp-not-inc     2540
+Local-gov            2093
+unknown              1836
+State-gov            1298
+Self-emp-inc         1116
+Federal-gov           960
+Without-pay            14
+Never-worked            7
+
+Top 10 Countries Summary:
+native_country  count   avg_age  avg_hours  high_income_rate
+ United-States  29153 38.657428  40.451892          0.245910
+        Mexico    639 33.322379  40.295775          0.051643
+       unknown    582 38.740550  41.515464          0.250859
+   Philippines    198 39.444444  39.595960          0.308081
+       Germany    137 39.255474  41.014599          0.321168
+        Canada    121 42.545455  40.404959          0.322314
+   Puerto-Rico    114 40.508772  38.570175          0.105263
+   El-Salvador    106 34.132075  36.792453          0.084906
+         India    100 38.090000  41.530000          0.400000
+          Cuba     95 45.768421  39.157895          0.263158
+
+Education Summary:
+   education  count  avg_hours  high_income_rate
+     HS-grad  10494  40.574995          0.159520
+Some-college   7282  38.868855          0.190332
+   Bachelors   5353  42.614048          0.414908
+     Masters   1722  43.832753          0.556911
+   Assoc-voc   1382  41.610709          0.261216
+        11th   1175  33.925957          0.051064
+  Assoc-acdm   1067  40.504217          0.248360
+        10th    933  37.052519          0.066452
+     7th-8th    645  39.365891          0.062016
+ Prof-school    576  47.425347          0.734375
+         9th    514  38.044747          0.052529
+        12th    433  35.780600          0.076212
+   Doctorate    413  46.973366          0.740920
+     5th-6th    332  38.849398          0.048193
+     1st-4th    166  38.234940          0.036145
+   Preschool     50  36.380000          0.000000
